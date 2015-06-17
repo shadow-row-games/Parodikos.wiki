@@ -1,1 +1,2 @@
-Welcome to the Parodikos wiki!
+#Welcome to the Parodikos wiki!
+I'll update this periodically with information about how the game works behind the scenes (and some pitfalls to avoid whilst working on it) as well as information about different equipment, enemies, and the like.
